@@ -1,0 +1,221 @@
+employee_id,first_name,last_name,email,department,salary,hire_date,performance_score,city,active
+1,Sonny,Tench,stench0@prweb.com,Product Management,412935.19,2026-05-07,62,Nakuru,True
+2,Sheila-kathryn,Kubik,skubik1@google.co.jp,Training,148535.65,2026-04-05,41,Eldoret,True
+3,Franz,Yeulet,fyeulet2@accuweather.com,Legal,973880.91,2024-10-14,4,Kisumu,True
+4,Mozelle,Beniesh,mbeniesh3@noaa.gov,Business Development,343823.25,2025-05-31,95,Nairobi,True
+5,Tammara,Fierman,tfierman4@tripod.com,Support,778329.6,2024-06-22,40,Nakuru,True
+6,Cicily,Tremeer,ctremeer5@deliciousdays.com,Support,591212.84,2026-01-10,63,Mombasa,False
+7,Justina,Everson,jeverson6@yandex.ru,Legal,954975.8,2025-02-17,52,Eldoret,True
+8,Selia,Steinham,ssteinham7@bloglovin.com,Sales,652641.28,2025-03-05,60,Kitale,True
+9,Ginger,Zecchini,gzecchini8@arizona.edu,Training,584171.53,2025-11-27,36,Nairobi,True
+10,Cary,Albany,calbany9@yolasite.com,Training,779434.12,2024-12-27,55,Kakamega,True
+11,Carlina,Veel,cveela@macromedia.com,Engineering,569251.11,2026-04-01,94,Kakamega,False
+12,Leeann,By,lbyb@washingtonpost.com,Support,142062.71,2026-03-27,64,Nakuru,True
+13,Land,Commuzzo,lcommuzzoc@sbwire.com,Business Development,811921.74,2026-02-07,84,Eldoret,True
+14,Dylan,Cockell,dcockelld@google.fr,Business Development,681605.3,2025-11-08,24,Nakuru,False
+15,Karlee,Gravey,kgraveye@timesonline.co.uk,Training,234813.77,2026-05-02,36,Nakuru,True
+16,Correy,McPhater,cmcphaterf@godaddy.com,Support,769510.83,2025-01-29,47,Nairobi,True
+17,Ethelyn,Thresh,ethreshg@hibu.com,Engineering,465617.66,2025-08-25,66,Malindi,False
+18,Nikos,Houlridge,nhoulridgeh@dyndns.org,Human Resources,886726.4,2025-02-11,5,Kitale,True
+19,Kennith,Ambrus,kambrusi@indiegogo.com,Engineering,785413.23,2025-03-18,27,Thika,False
+20,Alisha,Roberto,arobertoj@blogtalkradio.com,Human Resources,636375.63,2026-02-02,87,Eldoret,False
+21,Lonny,Lune,llunek@theguardian.com,Legal,714814.25,2026-03-29,50,Eldoret,False
+22,Merrie,Giampietro,mgiampietrol@t.co,Product Management,763070.13,2026-04-06,23,Kitale,True
+23,Marius,Walsh,mwalshm@prweb.com,Services,822587.14,2024-12-18,70,Garissa,True
+24,Leandra,Kittman,lkittmann@histats.com,Marketing,254068.36,2026-03-19,77,Nakuru,True
+25,Margarete,Steely,msteelyo@nasa.gov,Product Management,747890.17,2024-09-08,65,Mombasa,True
+26,Kalil,Wabey,kwabeyp@webeden.co.uk,Product Management,737291.69,2025-02-26,82,Nairobi,True
+27,Wait,Sancto,wsanctoq@dagondesign.com,Marketing,504657.99,2025-05-02,40,Eldoret,False
+28,Dyanne,de Keyser,ddekeyserr@woothemes.com,Business Development,429525.98,2025-08-16,42,Malindi,True
+29,Tiphani,Patrick,tpatricks@statcounter.com,Training,453871.33,2024-10-14,4,Nairobi,True
+30,Bettye,Millican,bmillicant@reuters.com,Sales,322081.8,2025-05-31,57,Garissa,True
+31,Kaylil,Quarless,kquarlessu@webeden.co.uk,Services,536548.52,2024-10-29,30,Eldoret,False
+32,Ninette,Lawranson,nlawransonv@utexas.edu,Services,886388.36,2025-12-17,2,Nairobi,True
+33,Nerissa,Hebron,nhebronw@bluehost.com,Human Resources,643515.76,2025-02-27,85,Nairobi,True
+34,Naoma,Tunney,ntunneyx@answers.com,Marketing,556363.57,2025-09-11,97,Mombasa,True
+35,Veronika,Boylan,vboylany@fc2.com,Accounting,502774.14,2025-02-19,39,Malindi,False
+36,Alleen,Forri,aforriz@symantec.com,Training,758104.43,2026-02-23,14,Malindi,True
+37,Briana,Skain,bskain10@auda.org.au,Sales,648583.74,2024-09-27,95,Garissa,True
+38,Austen,Wavell,awavell11@soup.io,Marketing,214284.71,2026-01-04,69,Garissa,True
+39,Maitilde,Scatchar,mscatchar12@desdev.cn,Research and Development,133043.51,2025-03-02,92,Malindi,False
+40,Duky,Guillem,dguillem13@amazonaws.com,Services,190727.28,2025-01-27,8,Kitale,False
+41,Ermengarde,Torregiani,etorregiani14@slashdot.org,Services,964126.03,2024-11-06,69,Garissa,True
+42,Cobb,Oehme,coehme15@storify.com,Accounting,838091.96,2024-11-30,32,Mombasa,True
+43,Duff,Plume,dplume16@bluehost.com,Accounting,274978.28,2026-01-31,43,Eldoret,True
+44,Vanda,Burns,vburns17@issuu.com,Accounting,491821.92,2025-06-06,79,Garissa,False
+45,Fionna,Stapforth,fstapforth18@stumbleupon.com,Business Development,610827.07,2024-12-07,100,Nairobi,True
+46,Gilberta,Glusby,gglusby19@hubpages.com,Services,984167.99,2026-01-24,69,Mombasa,True
+47,Mandi,Duffyn,mduffyn1a@dell.com,Business Development,892133.57,2025-12-04,75,Malindi,True
+48,Kristopher,Huson,khuson1b@over-blog.com,Marketing,433356.34,2025-10-02,43,Kakamega,True
+49,Nicola,Diego,ndiego1c@forbes.com,Research and Development,275648.74,2026-03-10,87,Thika,True
+50,Raquel,Renner,rrenner1d@bizjournals.com,Marketing,580672.36,2025-10-25,22,Thika,True
+51,Jeanelle,Dudley,jdudley1e@nytimes.com,Sales,648877.82,2024-10-03,63,Kitale,True
+52,Corey,Skyrme,cskyrme1f@paginegialle.it,Legal,378421.01,2025-10-08,8,Kisumu,False
+53,Mira,Gergely,mgergely1g@mysql.com,Sales,203346.95,2025-04-23,32,Malindi,True
+54,Coleen,Stivers,cstivers1h@apple.com,Research and Development,445928.56,2025-09-20,65,Eldoret,True
+55,Corny,Pickerell,cpickerell1i@4shared.com,Marketing,822436.58,2026-01-12,69,Garissa,False
+56,Katusha,Aloway,kaloway1j@drupal.org,Business Development,72936.37,2024-12-07,9,Mombasa,False
+57,Charo,Renneke,crenneke1k@yahoo.com,Marketing,397024.29,2024-11-21,99,Garissa,True
+58,Yasmeen,Angel,yangel1l@webeden.co.uk,Human Resources,281181.65,2025-12-24,36,Kisumu,False
+59,Erica,Maffin,emaffin1m@seesaa.net,Research and Development,303315.6,2025-02-09,85,Nairobi,True
+60,Darryl,Ambrogi,dambrogi1n@dagondesign.com,Services,518605.97,2025-11-28,19,Eldoret,False
+61,Carolus,Campione,ccampione1o@msn.com,Services,956692.65,2025-06-02,32,Kakamega,False
+62,Gusty,Casseldine,gcasseldine1p@state.tx.us,Business Development,374329.35,2025-10-12,2,Nairobi,False
+63,Cathi,Puttnam,cputtnam1q@creativecommons.org,Services,182765.79,2025-07-21,14,Eldoret,True
+64,Lacy,Sarl,lsarl1r@cornell.edu,Engineering,61587.56,2026-04-24,39,Kisumu,True
+65,Sayers,Bardwall,sbardwall1s@nih.gov,Training,604631.81,2024-10-17,39,Nairobi,False
+66,Hollis,Fitch,hfitch1t@last.fm,Product Management,748509.06,2025-04-10,17,Garissa,True
+67,Alex,Scallan,ascallan1u@bing.com,Marketing,206740.45,2024-12-05,60,Kisumu,True
+68,Robby,Kippax,rkippax1v@phpbb.com,Accounting,718866.86,2025-05-08,81,Kisumu,False
+69,Gary,Beardsworth,gbeardsworth1w@tripadvisor.com,Human Resources,777451.88,2026-01-15,10,Nairobi,False
+70,Erie,Oggers,eoggers1x@geocities.jp,Accounting,727568.5,2024-06-29,73,Thika,True
+71,Domeniga,Postle,dpostle1y@unicef.org,Human Resources,96229.7,2024-11-13,100,Nairobi,False
+72,Drusy,Meenehan,dmeenehan1z@salon.com,Services,49412.01,2024-05-11,5,Eldoret,True
+73,Sindee,Curuclis,scuruclis20@mapy.cz,Accounting,886662.75,2025-04-06,21,Mombasa,True
+74,Fern,Shearstone,fshearstone21@miibeian.gov.cn,Sales,648223.64,2025-12-17,65,Kakamega,True
+75,Kelila,Morforth,kmorforth22@slashdot.org,Product Management,792105.09,2024-12-27,89,Malindi,False
+76,Violet,Tapley,vtapley23@google.ru,Research and Development,520528.97,2024-06-13,69,Thika,True
+77,Desirae,Basler,dbasler24@ask.com,Sales,127828.51,2024-08-03,44,Garissa,False
+78,Kristo,Exer,kexer25@howstuffworks.com,Research and Development,940845.99,2026-03-08,92,Kisumu,True
+79,Abey,Merington,amerington26@infoseek.co.jp,Sales,578108.8,2025-11-30,17,Kakamega,True
+80,Revkah,Carlett,rcarlett27@statcounter.com,Legal,168559.31,2024-05-22,37,Kisumu,False
+81,Janenna,Browell,jbrowell28@bizjournals.com,Training,937802.01,2025-03-30,76,Thika,True
+82,Malachi,Berends,mberends29@eventbrite.com,Accounting,183233.04,2025-11-29,55,Garissa,True
+83,Vittoria,Sedgwick,vsedgwick2a@trellian.com,Legal,315488.85,2025-08-27,41,Kisumu,True
+84,Aldric,Chadburn,achadburn2b@npr.org,Business Development,475169.8,2026-01-07,25,Nairobi,True
+85,Jorey,Goodday,jgoodday2c@businessweek.com,Business Development,667212.31,2026-05-07,10,Thika,True
+86,Krista,Halpine,khalpine2d@chicagotribune.com,Human Resources,336234.13,2025-10-07,22,Mombasa,True
+87,Noami,Johnsey,njohnsey2e@cnn.com,Support,786051.4,2025-01-15,10,Nakuru,False
+88,Fayette,Pawlyn,fpawlyn2f@vkontakte.ru,Accounting,68532.96,2025-11-19,48,Nairobi,False
+89,Bette,Balassi,bbalassi2g@usda.gov,Accounting,74296.38,2024-07-21,9,Nairobi,False
+90,Jephthah,Hoofe,jhoofe2h@homestead.com,Human Resources,398544.21,2025-04-04,68,Nairobi,False
+91,Owen,Basketfield,obasketfield2i@ovh.net,Training,502251.97,2025-09-07,12,Kakamega,True
+92,Tibold,Cluett,tcluett2j@opensource.org,Legal,446769.47,2024-10-08,81,Nairobi,False
+93,Fancy,Jack,fjack2k@imageshack.us,Training,339450.65,2026-01-04,51,Eldoret,True
+94,Willie,Lemm,wlemm2l@microsoft.com,Marketing,910629.49,2024-08-24,64,Nairobi,False
+95,Brianne,Dodworth,bdodworth2m@bizjournals.com,Engineering,176650.41,2026-02-16,18,Nakuru,True
+96,Sutherland,McGebenay,smcgebenay2n@instagram.com,Research and Development,143381.02,2024-09-27,58,Malindi,True
+97,Ambur,Koene,akoene2o@hugedomains.com,Human Resources,504624.79,2025-01-29,24,Kitale,False
+98,Arliene,Hummerston,ahummerston2p@census.gov,Legal,359572.67,2025-05-21,4,Eldoret,True
+99,Jeanette,Barukh,jbarukh2q@va.gov,Training,181353.07,2025-08-14,78,Kisumu,True
+100,Madella,de Wilde,mdewilde2r@abc.net.au,Services,451160.8,2025-08-26,45,Malindi,False
+101,Reinaldos,Pardey,rpardey2s@hc360.com,Accounting,425301.11,2026-05-01,75,Malindi,True
+102,Farly,Anear,fanear2t@ucoz.com,Research and Development,834667.85,2025-06-06,82,Garissa,False
+103,Colene,Hince,chince2u@issuu.com,Human Resources,908143.34,2025-07-24,85,Thika,True
+104,Karina,Lawson,klawson2v@who.int,Sales,841272.08,2026-02-16,6,Thika,True
+105,Vivien,Shatford,vshatford2w@i2i.jp,Accounting,127673.46,2024-11-27,52,Mombasa,True
+106,Christen,Kobera,ckobera2x@businesswire.com,Marketing,198339.76,2024-09-18,5,Mombasa,False
+107,Donnell,Earry,dearry2y@utexas.edu,Engineering,295742.45,2026-03-29,78,Kitale,True
+108,Conny,Narey,cnarey2z@cnn.com,Product Management,609836.68,2024-06-04,51,Kitale,False
+109,Marleen,Stanlack,mstanlack30@amazon.co.uk,Services,905147.57,2024-08-19,76,Nakuru,True
+110,Stefa,Waszczykowski,swaszczykowski31@cdc.gov,Business Development,685873.57,2025-11-22,73,Kakamega,False
+111,Codi,Rudram,crudram32@artisteer.com,Engineering,84329.09,2025-07-04,73,Mombasa,True
+112,Dolores,Vaar,dvaar33@cbsnews.com,Sales,187688.56,2025-10-29,95,Mombasa,True
+113,Sella,Gilleon,sgilleon34@goo.ne.jp,Research and Development,488561.02,2025-06-05,78,Nakuru,False
+114,Ozzie,Dumberrill,odumberrill35@pinterest.com,Services,701629.62,2024-12-12,33,Mombasa,False
+115,Elianora,Lishman,elishman36@ucoz.ru,Human Resources,358542.11,2025-04-02,6,Kakamega,True
+116,Aube,Scoggins,ascoggins37@dyndns.org,Marketing,290064.83,2024-06-18,1,Mombasa,False
+117,Eilis,Gatrill,egatrill38@cocolog-nifty.com,Engineering,873309.42,2025-04-26,8,Mombasa,True
+118,Beverly,Jurca,bjurca39@senate.gov,Engineering,253217.34,2025-04-26,42,Thika,False
+119,Blaine,Tiley,btiley3a@narod.ru,Business Development,153699.8,2025-02-05,61,Kisumu,False
+120,Tabatha,Cussons,tcussons3b@parallels.com,Accounting,405601.12,2026-02-05,28,Nakuru,False
+121,Egbert,Killeley,ekilleley3c@howstuffworks.com,Research and Development,964641.94,2025-02-02,34,Malindi,True
+122,Benedikta,Abrahmson,babrahmson3d@shareasale.com,Legal,284280.7,2025-04-25,90,Thika,False
+123,Adorne,Lotwich,alotwich3e@dedecms.com,Marketing,754631.66,2026-05-03,97,Kisumu,True
+124,Harrie,Legonidec,hlegonidec3f@last.fm,Engineering,628359.88,2025-02-26,24,Kakamega,False
+125,Arman,Whaley,awhaley3g@blogtalkradio.com,Marketing,865911.02,2026-04-04,53,Kakamega,True
+126,Garfield,Wynett,gwynett3h@hatena.ne.jp,Marketing,834841.69,2025-04-04,77,Kisumu,False
+127,Libbie,Jiles,ljiles3i@salon.com,Sales,197776.54,2025-04-10,35,Kisumu,True
+128,Aili,Di Biaggi,adibiaggi3j@ucoz.ru,Legal,248294.44,2024-11-14,19,Thika,True
+129,Valentine,Landells,vlandells3k@chicagotribune.com,Services,354200.66,2024-10-24,22,Eldoret,True
+130,Buckie,Cruwys,bcruwys3l@howstuffworks.com,Engineering,483214.22,2025-12-05,43,Thika,False
+131,Stormie,Pennini,spennini3m@hibu.com,Product Management,610887.91,2024-06-18,76,Thika,False
+132,Bethany,Hearnah,bhearnah3n@eepurl.com,Research and Development,440332.11,2026-03-12,54,Eldoret,False
+133,Adlai,Shevlane,ashevlane3o@umn.edu,Sales,963835.87,2024-10-15,27,Kisumu,True
+134,Rowen,Neem,rneem3p@elpais.com,Research and Development,399810.11,2025-05-18,16,Eldoret,True
+135,Brendis,Giorgietto,bgiorgietto3q@stanford.edu,Accounting,601323.06,2025-04-14,36,Nakuru,False
+136,Jeanine,Gowen,jgowen3r@xinhuanet.com,Training,581734.96,2025-06-16,55,Kakamega,False
+137,Afton,Mussettini,amussettini3s@nasa.gov,Human Resources,425065.67,2025-06-23,58,Garissa,True
+138,Craggie,Davydychev,cdavydychev3t@plala.or.jp,Human Resources,805403.68,2025-11-06,93,Malindi,False
+139,Lorine,Beamont,lbeamont3u@jalbum.net,Business Development,880466.82,2025-08-05,11,Mombasa,True
+140,Aili,Pirt,apirt3v@biglobe.ne.jp,Human Resources,828340.56,2025-04-19,42,Garissa,True
+141,Louisa,Illidge,lillidge3w@sfgate.com,Engineering,133475.97,2025-07-06,43,Kisumu,False
+142,Theobald,Idale,tidale3x@addtoany.com,Engineering,763185.85,2025-05-26,62,Thika,False
+143,Goddart,Wadham,gwadham3y@phoca.cz,Human Resources,363457.85,2025-05-20,14,Nakuru,False
+144,Tamma,Puckett,tpuckett3z@virginia.edu,Sales,740291.7,2025-05-19,14,Garissa,False
+145,Roderigo,McCraw,rmccraw40@domainmarket.com,Research and Development,573173.44,2026-01-10,33,Kisumu,True
+146,Cyndie,Trenam,ctrenam41@paypal.com,Human Resources,810518.17,2025-03-23,20,Kitale,False
+147,Hurleigh,Brower,hbrower42@yale.edu,Services,48959.86,2026-02-26,88,Eldoret,True
+148,Gris,Life,glife43@hp.com,Sales,297276.15,2025-03-22,4,Nakuru,True
+149,Ginni,Troth,gtroth44@ehow.com,Engineering,746288.17,2025-03-21,4,Kakamega,False
+150,Doroteya,Bachmann,dbachmann45@barnesandnoble.com,Sales,170381.78,2024-12-15,14,Garissa,True
+151,Sheila-kathryn,Warboy,swarboy46@cnn.com,Engineering,996549.11,2026-02-14,78,Nakuru,True
+152,Bucky,Denial,bdenial47@behance.net,Marketing,949780.65,2026-03-06,45,Kakamega,False
+153,Rosita,Sprankling,rsprankling48@goodreads.com,Human Resources,395427.45,2024-12-24,13,Eldoret,False
+154,Ashton,Kivits,akivits49@clickbank.net,Research and Development,903249.2,2025-03-26,5,Thika,False
+155,Ana,Featonby,afeatonby4a@statcounter.com,Training,736402.63,2025-02-11,23,Nakuru,True
+156,Rochette,Tiernan,rtiernan4b@moonfruit.com,Marketing,472447.45,2026-04-08,85,Kitale,True
+157,Felipe,Ezzle,fezzle4c@chicagotribune.com,Product Management,255377.35,2026-02-28,75,Malindi,False
+158,Willi,Scrange,wscrange4d@blog.com,Training,229303.31,2026-04-21,81,Kitale,False
+159,Aldwin,Coppins,acoppins4e@yahoo.co.jp,Accounting,963114.16,2025-09-19,64,Eldoret,False
+160,Carlin,Tremollet,ctremollet4f@yandex.ru,Support,511460.59,2025-12-01,6,Garissa,True
+161,Alix,Pautot,apautot4g@usnews.com,Training,183523.13,2024-08-22,27,Thika,True
+162,Lilas,Whetson,lwhetson4h@reverbnation.com,Sales,976684.78,2026-01-15,98,Nairobi,False
+163,Adham,Hamner,ahamner4i@wikipedia.org,Accounting,129216.42,2025-06-03,38,Malindi,True
+164,Marnie,Brennenstuhl,mbrennenstuhl4j@cmu.edu,Business Development,575851.04,2026-03-23,6,Malindi,False
+165,Levy,Waddie,lwaddie4k@surveymonkey.com,Sales,873503.59,2025-08-02,89,Nakuru,False
+166,Hayley,Sixsmith,hsixsmith4l@prlog.org,Legal,278963.01,2024-09-01,17,Mombasa,True
+167,Humphrey,Kures,hkures4m@furl.net,Services,523481.12,2025-04-01,40,Kisumu,False
+168,Cosme,Witling,cwitling4n@arstechnica.com,Business Development,628951.81,2024-09-23,61,Kakamega,True
+169,Beverley,Mercey,bmercey4o@live.com,Business Development,505568.05,2025-04-29,50,Thika,False
+170,Giffie,Manuel,gmanuel4p@spotify.com,Marketing,48238.27,2025-08-24,87,Garissa,True
+171,Leora,Genge,lgenge4q@ovh.net,Product Management,194417.14,2025-05-08,37,Kisumu,True
+172,Kathi,Goldwater,kgoldwater4r@tiny.cc,Human Resources,997981.59,2024-06-03,4,Mombasa,True
+173,Brit,Keedy,bkeedy4s@woothemes.com,Business Development,855693.16,2025-01-01,45,Kisumu,False
+174,Marylin,Matteau,mmatteau4t@statcounter.com,Research and Development,786702.92,2026-01-30,24,Nairobi,True
+175,Garrott,Smissen,gsmissen4u@ustream.tv,Business Development,116430.33,2024-08-20,76,Malindi,True
+176,Dale,Deely,ddeely4v@sitemeter.com,Marketing,194134.63,2025-02-21,44,Eldoret,False
+177,Bobine,Gavrielly,bgavrielly4w@instagram.com,Legal,296405.16,2024-09-03,85,Mombasa,True
+178,Putnam,Radnedge,pradnedge4x@jimdo.com,Research and Development,541433.8,2026-01-26,71,Garissa,False
+179,Hamid,Kemwall,hkemwall4y@fastcompany.com,Services,146582.36,2025-12-25,60,Eldoret,True
+180,Lev,Brook,lbrook4z@house.gov,Research and Development,523438.27,2025-07-14,87,Kisumu,False
+181,Alasteir,Dupree,adupree50@yandex.ru,Support,237030.7,2024-06-11,31,Nakuru,True
+182,Kerrie,Whitticks,kwhitticks51@cnn.com,Product Management,765294.41,2025-02-10,99,Nairobi,True
+183,Silva,Bargh,sbargh52@oakley.com,Training,358220.25,2025-06-13,20,Nairobi,False
+184,Reine,Salkeld,rsalkeld53@nba.com,Sales,585060.76,2025-03-30,94,Mombasa,False
+185,Dore,Maciak,dmaciak54@dailymail.co.uk,Training,692627.96,2025-07-24,41,Mombasa,True
+186,Dayna,Iddon,diddon55@zdnet.com,Business Development,119492.24,2025-08-20,80,Kakamega,True
+187,Keeley,Joret,kjoret56@nba.com,Accounting,527310.83,2024-10-24,2,Thika,True
+188,Gregorius,Coan,gcoan57@github.io,Engineering,772070.43,2025-07-21,86,Thika,True
+189,Kial,Leare,kleare58@nps.gov,Services,923650.87,2024-10-08,6,Kisumu,True
+190,Fancy,Cristofano,fcristofano59@time.com,Sales,920463.04,2026-03-11,9,Kitale,True
+191,Haywood,Etchells,hetchells5a@psu.edu,Engineering,398693.34,2025-01-24,28,Kisumu,False
+192,Nils,Paffitt,npaffitt5b@infoseek.co.jp,Research and Development,799912.54,2025-07-05,88,Eldoret,False
+193,Jorey,Gantley,jgantley5c@addtoany.com,Accounting,75209.0,2024-07-09,91,Kakamega,True
+194,Richmond,Jeduch,rjeduch5d@parallels.com,Training,458678.36,2025-02-20,13,Thika,True
+195,Maisie,Sieghart,msieghart5e@zdnet.com,Business Development,330993.68,2025-09-04,46,Kisumu,True
+196,Edin,Lelliott,elelliott5f@spotify.com,Sales,312720.57,2025-10-03,39,Garissa,True
+197,Berenice,Kerans,bkerans5g@usatoday.com,Product Management,664790.06,2024-06-07,46,Nakuru,True
+198,Winnah,Gilleson,wgilleson5h@csmonitor.com,Support,313484.02,2026-04-03,62,Nakuru,False
+199,Tish,Moulsdall,tmoulsdall5i@ucoz.com,Engineering,997805.72,2024-10-29,24,Malindi,True
+200,Brook,Picken,bpicken5j@scribd.com,Research and Development,551476.04,2025-01-04,27,Garissa,True
+201,Chan,Dybbe,cdybbe5k@360.cn,Business Development,773204.72,2024-12-18,62,Nakuru,True
+202,Lindsey,Hubback,lhubback5l@hubpages.com,Engineering,207004.15,2025-02-02,47,Thika,True
+203,Rivy,Rash,rrash5m@shutterfly.com,Legal,360733.15,2025-06-08,26,Garissa,True
+204,Gerrard,Kleynermans,gkleynermans5n@163.com,Support,546058.43,2024-07-18,93,Malindi,False
+205,Estelle,Tytterton,etytterton5o@chronoengine.com,Support,396280.55,2026-04-24,72,Mombasa,False
+206,Angelico,McPhee,amcphee5p@ning.com,Human Resources,527405.68,2026-03-09,89,Kakamega,False
+207,Micheline,Bloxsum,mbloxsum5q@google.fr,Engineering,985092.15,2025-06-08,52,Mombasa,True
+208,Granny,Legonidec,glegonidec5r@dyndns.org,Support,763961.65,2025-05-24,96,Kisumu,True
+209,Alonso,Bilton,abilton5s@businessweek.com,Legal,687927.88,2024-10-17,33,Eldoret,True
+210,Sutherland,Blueman,sblueman5t@a8.net,Accounting,35628.45,2026-01-27,81,Garissa,True
+211,Missy,Bilt,mbilt5u@uiuc.edu,Business Development,929470.17,2024-07-15,86,Kakamega,False
+212,Grethel,Copping,gcopping5v@va.gov,Product Management,69679.99,2024-09-02,3,Garissa,True
+213,Hynda,Adamides,hadamides5w@amazon.co.uk,Sales,275272.34,2024-07-27,33,Malindi,True
+214,Dame,Duny,dduny5x@yellowbook.com,Human Resources,584804.29,2025-07-17,43,Kisumu,True
+215,Roanne,Clapison,rclapison5y@wordpress.com,Support,937177.37,2026-03-18,39,Mombasa,False
+216,Morgun,Gouck,mgouck5z@4shared.com,Research and Development,948796.99,2025-07-31,2,Thika,True
+217,Brantley,Earie,bearie60@miitbeian.gov.cn,Business Development,221456.83,2024-05-14,15,Kitale,False
+218,Larina,Dyott,ldyott61@theguardian.com,Human Resources,314417.41,2026-01-01,19,Nakuru,True
+219,Myrilla,Landells,mlandells62@creativecommons.org,Marketing,817983.38,2024-09-08,17,Kisumu,True
+220,Abby,Apfel,aapfel63@cyberchimps.com,Engineering,706522.54,2025-07-08,17,Eldoret,True
